@@ -198,4 +198,6 @@ Screens not mocked up (find Packs, quiz, settings, inbox and the rest) follow th
 - [x] Chat safety cues (blurred contact, tip banner) feel calm, not preachy
 - [x] Report queue fits how you'd work reports at launch
 - [x] Overall look matches the brand board
-- [ ] Approved for Claude Code to build
+- [x] Approved for Claude Code to build
+
+Brad approved the mockups on Dec 12, 2026. Screen work may start.

@@ -1,6 +1,6 @@
 # Design
 
-**Approved mockups are the source of truth for every screen.** The living canvas is
+**Approved mockups are the source of truth for every screen.** Brad approved them on Dec 12, 2026. The living canvas is
 [Derps v1 key screens](https://claude.ai/artifact/3b98yBdmxtHMeiWgiZwaAY). `mockups/` holds a copy of
 each artboard's HTML (390×844 phone frames; the portal is 1440×900) for reference while building.
 

@@ -23,9 +23,9 @@ living doc disagree, ask Brad which wins, then update the repo copy in the same 
 
 ## Hard gate
 
-**No screen work starts until Brad has approved the mockups** (the review checklist in the UX spec
-ends with "Approved for Claude Code to build"). Until then, only Phase 0 stories with no visual
-output (F-1 to F-4, F-6) may proceed. If you can't confirm approval, ask.
+**Mockups approved by Brad on Dec 12, 2026.** Screen work may proceed, built exactly to the approved
+mockups in `docs/design/mockups/` and the UX spec. Any visible difference from them still waits for
+Brad (see below).
 
 ## How to work
 
