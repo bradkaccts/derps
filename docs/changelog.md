@@ -3,6 +3,10 @@
 Newest first. Each entry is the plain-English summary from its pull request: what changed for
 members or for the project, and why.
 
+## Dec 13, 2026 — Logo and mascot chosen
+
+Brad picked the boop bubble (a paw print whose pad is a chat bubble) as the Derps logo and app icon. The cartoon mutt stays as the in-app mascot for welcome, empty, waiting and oops moments. The icon files and ten mutt illustrations are now in the design folder, ready for the app.
+
 ## Dec 12, 2026 — Mockups approved
 
 Brad approved the key-screen mockups, so building the app's screens can begin. Every screen is built to match them; anything that looks or behaves differently comes back to Brad first.
