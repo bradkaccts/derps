@@ -1,0 +1,12 @@
+# Changelog
+
+Newest first. Each entry is the plain-English summary from its pull request: what changed for
+members or for the project, and why.
+
+## Dec 13, 2026 — The development spec is in the repo
+
+We added the full plan for rebuilding Derps as a native Android app: what we're building and why,
+how every screen should look and behave, how the backend keeps members' locations private, how each
+change gets tested and released, and the ordered list of work. We also added the rulebook Claude
+Code follows (`CLAUDE.md`), including which changes Brad reviews before they go in. No app code
+changed yet. Screen work starts once Brad approves the mockups.

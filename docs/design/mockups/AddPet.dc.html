@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Add your pet</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2B1D3A}a:hover{color:#C93F1E}
+
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFF3DF; color: #2B1D3A; font-family: 'DM Sans', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+<header style="flex: none; padding: 48px 20px 10px; display: flex; align-items: center; gap: 12px">
+<a href="Welcome.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B1D3A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+<h1 style="margin: 0; font-family: 'Bagel Fat One', 'DM Sans', sans-serif; font-weight: 400; font-size: 28px; line-height: 1">Add your pet</h1>
+</header>
+<main style="flex: 1; min-height: 0; overflow: hidden; padding: 0 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="position: relative; height: 200px; border: 3px solid #2B1D3A; border-radius: 24px; background: #20B2AA; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<svg role="img" aria-label="Photo of Biscuit" width="170" height="170" viewBox="0 0 200 200"><g stroke="#2B1D3A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M52 78 L40 18 L88 52 Z" fill="#C9822B"></path><path d="M140 56 C176 40 196 70 182 112 C176 128 160 124 156 108 Z" fill="#8A5326"></path><ellipse cx="100" cy="108" rx="66" ry="62" fill="#F2C27B"></ellipse><path d="M58 70 C78 60 96 76 92 98 C88 116 64 118 54 104 Z" fill="#C9822B"></path><ellipse cx="100" cy="146" rx="36" ry="24" fill="#FFF3DF"></ellipse><circle cx="76" cy="94" r="15" fill="#FFFFFF"></circle><circle cx="126" cy="98" r="11" fill="#FFFFFF"></circle></g><circle cx="82" cy="90" r="6" fill="#2B1D3A"></circle><circle cx="122" cy="102" r="5" fill="#2B1D3A"></circle><path d="M88 128 Q100 120 112 128 Q106 140 100 140 Q94 140 88 128 Z" fill="#2B1D3A"></path><path d="M104 150 C106 168 118 180 128 174 C136 168 130 152 120 150 Z" fill="#F6A6B8" stroke="#2B1D3A" stroke-width="5" stroke-linejoin="round"></path><path d="M84 150 Q100 158 120 150" fill="none" stroke="#2B1D3A" stroke-width="5" stroke-linecap="round"></path></svg>
+<button type="button" style="position: absolute; right: 12px; bottom: 12px; border: 2px solid #2B1D3A; background: #FFF3DF; color: #2B1D3A; border-radius: 999px; padding: 0 14px; min-height: 44px; font-family: inherit; font-size: 14px; font-weight: 700">Retake</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="pet-name" style="font-size: 14px; font-weight: 700">Name</label><input id="pet-name" type="text" value="Biscuit" style="box-sizing: border-box; width: 100%; min-height: 48px; border: 2px solid #2B1D3A; border-radius: 14px; background: #FFFFFF; padding: 0 14px; font-family: inherit; font-size: 16px; color: #2B1D3A"></div>
+<fieldset style="margin: 0; padding: 0; border: none; display: flex; flex-direction: column; gap: 6px"><legend style="font-size: 14px; font-weight: 700; padding: 0; margin-bottom: 6px">Biscuit is a</legend>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 2px solid #2B1D3A; border-radius: 14px; overflow: hidden">
+<button type="button" aria-pressed="true" style="border: none; background: #F5B323; min-height: 48px; font-family: inherit; font-size: 16px; font-weight: 700; color: #2B1D3A">Dog</button>
+<button type="button" aria-pressed="false" style="border: none; border-left: 2px solid #2B1D3A; background: #FFFFFF; min-height: 48px; font-family: inherit; font-size: 16px; font-weight: 500; color: #2B1D3A">Cat</button>
+</div></fieldset>
+<div style="display: grid; grid-template-columns: 2fr 1fr; gap: 10px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="breed" style="font-size: 14px; font-weight: 700">Breed</label><input id="breed" type="text" value="Lab mix" style="box-sizing: border-box; width: 100%; min-height: 48px; border: 2px solid #2B1D3A; border-radius: 14px; background: #FFFFFF; padding: 0 14px; font-family: inherit; font-size: 16px; color: #2B1D3A"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="age" style="font-size: 14px; font-weight: 700">Age</label><input id="age" type="text" value="2 yrs" style="box-sizing: border-box; width: 100%; min-height: 48px; border: 2px solid #2B1D3A; border-radius: 14px; background: #FFFFFF; padding: 0 14px; font-family: inherit; font-size: 16px; color: #2B1D3A"></div>
+</div>
+<fieldset style="margin: 0; padding: 0; border: none"><legend style="font-size: 14px; font-weight: 700; padding: 0; margin-bottom: 8px">Vibes (pick up to 3)</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><button type="button" aria-pressed="true" style="border: 2px solid #2B1D3A; background: #2B1D3A; color: #FFF3DF; border-radius: 999px; padding: 0 14px; min-height: 40px; font-family: inherit; font-size: 14px; font-weight: 700">Playful</button><button type="button" aria-pressed="true" style="border: 2px solid #2B1D3A; background: #2B1D3A; color: #FFF3DF; border-radius: 999px; padding: 0 14px; min-height: 40px; font-family: inherit; font-size: 14px; font-weight: 700">Goofy</button><button type="button" aria-pressed="true" style="border: 2px solid #2B1D3A; background: #2B1D3A; color: #FFF3DF; border-radius: 999px; padding: 0 14px; min-height: 40px; font-family: inherit; font-size: 14px; font-weight: 700">Ball-obsessed</button><button type="button" aria-pressed="false" style="border: 2px solid #2B1D3A; background: #FFFFFF; color: #2B1D3A; border-radius: 999px; padding: 0 14px; min-height: 40px; font-family: inherit; font-size: 14px; font-weight: 700">Chill</button><button type="button" aria-pressed="false" style="border: 2px solid #2B1D3A; background: #FFFFFF; color: #2B1D3A; border-radius: 999px; padding: 0 14px; min-height: 40px; font-family: inherit; font-size: 14px; font-weight: 700">Shy at first</button><button type="button" aria-pressed="false" style="border: 2px solid #2B1D3A; background: #FFFFFF; color: #2B1D3A; border-radius: 999px; padding: 0 14px; min-height: 40px; font-family: inherit; font-size: 14px; font-weight: 700">Cuddly</button></div>
+</fieldset>
+</main>
+<div style="flex: none; padding: 12px 20px 32px; display: grid; grid-template-columns: 1fr 1.3fr; gap: 10px">
+<a href="AddPet.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 56px; border: 2px solid #2B1D3A; background: #FFFFFF; color: #2B1D3A; border-radius: 999px; font-size: 15px; font-weight: 700; text-decoration: none">Add another pet</a>
+<a href="Main.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 56px; background: #2B1D3A; color: #FFF3DF; border-radius: 999px; font-size: 18px; font-weight: 700; text-decoration: none">Save Biscuit</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
