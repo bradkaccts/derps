@@ -3,6 +3,10 @@
 Newest first. Each entry is the plain-English summary from its pull request: what changed for
 members or for the project, and why.
 
+## Dec 22, 2026 — Build plan and technical spec ready for review
+
+Claude Code now has a detailed rulebook for the build: exactly which data the app stores and who can see it, how the app talks to the server, every screen's address, where every word on screen comes from, and which usage events we count. There is also a week-by-week plan that breaks the four-month build into about 50 small tasks, each with its tests, what it depends on and whether it needs Brad's sign-off. Claude Code gets reviewer helpers that check its own work for bugs, privacy and design differences before anything merges, plus safety rails that stop it touching the live app or secrets. Nothing gets built until Brad approves the plan.
+
 ## Dec 13, 2026 — Logo and mascot chosen
 
 Brad picked the boop bubble (a paw print whose pad is a chat bubble) as the Derps logo and app icon. The cartoon mutt stays as the in-app mascot for welcome, empty, waiting and oops moments. The icon files and ten mutt illustrations are now in the design folder, ready for the app.
