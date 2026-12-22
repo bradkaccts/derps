@@ -11,6 +11,10 @@ comments and approves.
 | Architecture and data model | [spec/03-architecture.md](spec/03-architecture.md) | [Claude Doc](https://claude.ai/artifact/UAUoALuvAH4LpQubYAGzuL) | Decisions made; in review |
 | Quality and delivery | [spec/04-quality-and-delivery.md](spec/04-quality-and-delivery.md) | [Claude Doc](https://claude.ai/artifact/MyNTTadKmYtjmbXndpXbo9) | In review |
 | Backlog | [spec/05-backlog.md](spec/05-backlog.md) | [Claude Doc](https://claude.ai/artifact/Rkmuu8dBwNLJWrhYioLuXL) | In review |
+| Technical spec | [spec/06-technical-spec.md](spec/06-technical-spec.md) | | Draft, for Brad's review |
+| How Claude Code works | [plan/01-agentic-workflow.md](plan/01-agentic-workflow.md) | [Implementation plan doc](https://claude.ai/artifact/RGZ3Qh23fw8odTE5X5Do5f) | Draft, for Brad's review |
+| Implementation plan M0 to M6 | [plan/02-implementation-plan.md](plan/02-implementation-plan.md) | [Implementation plan doc](https://claude.ai/artifact/RGZ3Qh23fw8odTE5X5Do5f) | Draft, for Brad's review |
+| Build status | [plan/status.md](plan/status.md) | | Waiting for approval to start |
 | Decision records | [adr/](adr/README.md) | | Accepted |
 | Changelog (plain English) | [changelog.md](changelog.md) | | Ongoing |
 

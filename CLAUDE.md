@@ -15,6 +15,10 @@ Claude Code is the developer.
 | Architecture and data model | `docs/spec/03-architecture.md` |
 | Testing, CI, releases, review rules, Definition of Done | `docs/spec/04-quality-and-delivery.md` |
 | Ordered backlog with acceptance criteria | `docs/spec/05-backlog.md` |
+| Technical spec: schema, security rules matrix, API contracts, routes, tokens, copy, events, secrets, seed | `docs/spec/06-technical-spec.md` |
+| How each session works (the loop, Definition of Ready, review agents) | `docs/plan/01-agentic-workflow.md` |
+| Task-by-task implementation plan, milestones M0 to M6 | `docs/plan/02-implementation-plan.md` |
+| Live build status, next ready task, questions for Brad | `docs/plan/status.md` |
 | Decisions already made — do not reopen | `docs/adr/` |
 | Plain-English history of every change | `docs/changelog.md` |
 
@@ -29,8 +33,10 @@ Brad (see below).
 
 ## How to work
 
-1. Take the next story from `docs/spec/05-backlog.md`, in order. One story per branch and pull request.
-   Branch name: the story ID plus a slug, e.g. `pk-3-join-pack`.
+1. Start every session with the `start-task` skill. It takes the next `ready` task from
+   `docs/plan/status.md` (tasks follow `docs/plan/02-implementation-plan.md`, which splits the backlog
+   stories). One task per session, branch and pull request. Branch name: the task ID plus a slug, e.g.
+   `pk-3-join-pack`. Don't start the build until `status.md` says Brad has approved the plan.
 2. Write the failing tests from the story's Given / When / Then criteria first.
 3. Build the smallest thing that passes. Match the mockup and UX spec exactly; use only design
    tokens and copy-deck strings.
@@ -41,6 +47,13 @@ Brad (see below).
    English a non-developer can follow: no file names, no jargon.
 6. Add the same plain-English summary to the top of `docs/changelog.md`.
 7. Merge yourself when all checks are green **unless** the change is in the "waits for Brad" list.
+   Update `docs/plan/status.md` in the same pull request.
+
+Tools for this loop live in `.claude/`: skills `start-task`, `new-migration`, `new-screen`,
+`new-edge-function`, `open-pr`; review subagents `reviewer`, `security-reviewer`, `rls-tester`,
+`ux-checker`; and guard hooks that block production commands, force-pushes, `.env` access and skipped
+tests. Cloud sessions may not load hooks, so CI and branch protection are the real gates; never rely on a
+hook to catch something you should not do.
 
 ## What waits for Brad
 
