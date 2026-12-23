@@ -11,13 +11,14 @@ Claude Code is the developer.
 |---|---|
 | Product requirements (approved) | `docs/spec/01-product-requirements.md` |
 | UX spec, screens S-01..S-43, portal P-01..P-07 | `docs/spec/02-ux-spec.md` |
-| Approved mockups | `docs/design/mockups/` and `docs/design/README.md` |
+| Approved screens: Lovable baseline (after handoff), Dec 12 mockups (before) | `docs/design/lovable-baseline/`, `docs/design/mockups/`, `docs/design/README.md` |
 | Architecture and data model | `docs/spec/03-architecture.md` |
 | Testing, CI, releases, review rules, Definition of Done | `docs/spec/04-quality-and-delivery.md` |
 | Ordered backlog with acceptance criteria | `docs/spec/05-backlog.md` |
 | Technical spec: schema, security rules matrix, API contracts, routes, tokens, copy, events, secrets, seed | `docs/spec/06-technical-spec.md` |
 | How each session works (the loop, Definition of Ready, review agents) | `docs/plan/01-agentic-workflow.md` |
 | Task-by-task implementation plan, milestones M0 to M6 | `docs/plan/02-implementation-plan.md` |
+| Lovable handoff runbook and arrival checks | `docs/plan/03-lovable-handoff.md` |
 | Live build status, next ready task, questions for Brad | `docs/plan/status.md` |
 | Decisions already made — do not reopen | `docs/adr/` |
 | Plain-English history of every change | `docs/changelog.md` |
@@ -27,9 +28,12 @@ living doc disagree, ask Brad which wins, then update the repo copy in the same 
 
 ## Hard gate
 
-**Mockups approved by Brad on Dec 12, 2026.** Screen work may proceed, built exactly to the approved
-mockups in `docs/design/mockups/` and the UX spec. Any visible difference from them still waits for
-Brad (see below).
+**Screens come from Lovable (ADR 009, Dec 23, 2026).** Brad designs every app screen in Lovable with
+sample data. Until he posts "The Lovable screens are approved" and the handoff (H-1, see
+`docs/plan/03-lovable-handoff.md`) merges, do backend work only: no screens in `apps/mobile`. After
+handoff, the baseline in `docs/design/lovable-baseline/` plus the UX spec is the visual source of truth
+(replacing the Dec 12 mockups). Keep the screens exactly as approved; any visible difference waits for
+Brad. Never sync or push to the Lovable repository.
 
 ## How to work
 
@@ -38,7 +42,7 @@ Brad (see below).
    stories). One task per session, branch and pull request. Branch name: the task ID plus a slug, e.g.
    `pk-3-join-pack`. Don't start the build until `status.md` says Brad has approved the plan.
 2. Write the failing tests from the story's Given / When / Then criteria first.
-3. Build the smallest thing that passes. Match the mockup and UX spec exactly; use only design
+3. Build the smallest thing that passes. Match the Lovable baseline and UX spec exactly; use only design
    tokens and copy-deck strings.
 4. Run the checks locally (see Commands). Then do a separate review pass over your own diff
    (correctness, security rules, these conventions) and fix what you find. Run a security review
@@ -59,7 +63,7 @@ hook to catch something you should not do.
 
 Merge on your own when checks pass, except for these, which need Brad's approval in the pull request:
 
-- A visible UX difference from the approved mockup or UX spec: new screen, changed flow, changed
+- A visible UX difference from the approved Lovable baseline or UX spec: new screen, changed flow, changed
   meaning of copy, a new notification, a changed celebration or animation.
 - Any change that loosens a security rule, or touches the privacy guard tests.
 - A new vendor, paid service, or new phone permission.

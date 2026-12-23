@@ -4,6 +4,8 @@ Dec 13, 2026 · @Brad Kerr
 
 ## Summary
 
+> **Dec 23, 2026:** screens are now designed by Brad in Lovable and imported (ADR 009). The implementation plan splits each story with a screen into an -api task (server half of the criteria) and a -ui task (screen half). F-5a and F-5b are replaced by handoff tasks H-1 to H-3. The criteria below are unchanged.
+
 This is the ordered list of work Claude Code builds from, one story per pull request. It turns the requirement IDs in the [product requirements](https://claude.ai/artifact/L3RrBrfFixMmkprTGiDPUS), the screens in the [UX spec](https://claude.ai/artifact/RAyPKDT1mJ44AmQM8Dy7J9) and the tables in the [architecture doc](https://claude.ai/artifact/UAUoALuvAH4LpQubYAGzuL) into buildable pieces with tests.
 
 | Phase | Goal | Ends when | Rough size |

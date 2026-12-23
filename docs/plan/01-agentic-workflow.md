@@ -1,6 +1,6 @@
 # How Claude Code builds Derps
 
-Status: draft for Brad's review, 2026-12-22.
+Status: draft for Brad's review, 2026-12-22; revised 2026-12-23 for the Lovable-first screens (ADR 009).
 
 This is the working loop for every Claude Code session on Derps. CLAUDE.md is the short rulebook; this file
 is the longer how-to. If they disagree, CLAUDE.md wins and this file is fixed in the same pull request.
@@ -55,7 +55,7 @@ flowchart LR
 A task can start when all of these are true:
 
 - Its dependencies in the plan are `done` (merged), not just open.
-- Every screen it touches has an approved mockup and a UX spec entry.
+- Every screen it touches is in the approved Lovable baseline (`docs/design/lovable-baseline/`) and has a UX spec entry. Before handoff, no -ui task is ready. -api tasks don't need a screen.
 - Every table, function, route, string and event it needs is in the technical spec, or the task itself is
   to add it.
 - Any outside account it needs exists (the plan lists these as Brad's to-dos with the week they're needed).
@@ -100,7 +100,7 @@ the repo's local Claude Code hooks.
 | `reviewer` | Subagent (read-only) | Every PR, before marking ready |
 | `security-reviewer` | Subagent (read-only) | Anything touching `supabase/`, auth, location, verification, moderation, Storage, secrets, analytics |
 | `rls-tester` | Subagent | New or changed tables and policies: writes the missing pgTAP cells |
-| `ux-checker` | Subagent (read-only) | Screens: compares against mockup, UX spec, tokens and copy deck |
+| `ux-checker` | Subagent (read-only) | Screens: compares against the Lovable baseline, UX spec, tokens and copy deck |
 | `start-task` | Skill | Beginning of every session |
 | `new-migration` | Skill | Any schema change |
 | `new-screen` | Skill | Any screen |
@@ -112,7 +112,8 @@ the repo's local Claude Code hooks.
 Ask Brad in the PR (label `needs-brad`) or in `status.md` "Questions for Brad", then keep working on
 something unblocked:
 
-- The mockup and the UX spec disagree, or neither covers a state the screen needs.
+- The Lovable baseline and the UX spec disagree, or neither covers a state the screen needs.
+- A Lovable screen needs data or an action the backend doesn't offer, or the reverse.
 - A test from the spec can't pass without changing the spec.
 - A task needs a vendor, permission, paid plan or account that isn't set up.
 - An ADR seems wrong (write a proposed ADR instead of working around it).
