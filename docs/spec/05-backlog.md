@@ -221,7 +221,7 @@ Sizes assume Claude Code works most days with Brad reviewing within a day or two
 **MT-5 Notification settings and quiet hours** 🎨 · NTF-2 · S-41
 
 - Given settings, when a member turns off a type, then no push of that type is sent.
-- Given quiet hours (default 10 PM to 7 AM local), when a push would fire, then it waits until quiet hours end, except meetup reminders the member opted into.
+- Given quiet hours (default 10 PM to 8 AM local), when a push would fire, then it waits until quiet hours end, except meetup reminders the member opted into.
 
 **MT-6 Safety Center** 🎨 · TS-8 · S-42
 

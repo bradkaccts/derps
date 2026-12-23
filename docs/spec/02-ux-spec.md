@@ -160,7 +160,7 @@ The app meets WCAG 2.2 AA everywhere, including on every city color theme.
 
 - **Contrast:** body text is Night Plum (#2B1D3A) on light colors. White text never sits on Chili (#E4502F) at small sizes, because it falls below 4.5:1; use the deeper Oxnard chili (#C93F1E) or plum text instead.
 - **Touch targets:** at least 48 dp, with 8 dp between targets.
-- **Screen readers:** every image, icon button and swipe card has a label ("Luna, 2-year-old corgi, playful, about 2 miles away. Like or pass.").
+- **Screen readers:** every image, icon button and swipe card has a label ("Luna, 2-year-old corgi, playful, 1 to 3 miles away. Like or pass.").
 - **Text size:** layouts hold at 200% system text size; nothing is clipped, cards grow taller.
 - **Color is never the only signal:** status also has a word or icon.
 - **City themes:** each city sets one accent color (Ventura Pacific, Ojai Pink Moment, Oxnard Chili, Thousand Oaks Agave, Camarillo Marigold) used for the city chip, Pack card defaults and celebrations. Text, buttons and the tab bar stay the same everywhere, so the app always feels like one app.

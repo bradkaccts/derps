@@ -27,11 +27,10 @@ these conventions, so the arrival checks should mostly pass:
 - A `HANDOFF.md` listing screens, routes and data functions, which H-1 uses for the inventory.
 - Covers S-01 to S-42; S-43, adoption and the staff portal are out of scope.
 
-Open questions for Brad found while writing the pack (H-1 can't close them on its own):
+Decided by Brad on Dec 23, 2026 (the prompts already follow both):
 
-- The deck mockup says "About 2 miles away", but the requirements allow distance bands only. The prompts use
-  bands.
-- Quiet hours end at 8 AM in the UX spec and 7 AM in backlog MT-5. The prompts use 8 AM.
+- Distance shows as bands only ("1 to 3 miles away"), never "About 2 miles away" as one old mockup has it.
+- Quiet hours default to 10 PM to 8 AM.
 
 ## H-1 Import and arrival check
 
