@@ -3,6 +3,10 @@
 Newest first. Each entry is the plain-English summary from its pull request: what changed for
 members or for the project, and why.
 
+## Dec 23, 2026 — Lovable first, then plumbing, as the standard way of working
+
+From now on, every part of Derps that members see starts in Lovable. Brad builds the screens with sample data, tries them with a few real Ventura owners, fixes what trips people up, and signs off. Only then does Claude Code build the behind-the-scenes plumbing and connect it to those screens. Claude Code no longer builds anything while the design is still changing. For the first version this means about six weeks of design and user tests first, with launch now around week 22.
+
 ## Dec 23, 2026 — Two small choices settled
 
 Pet cards show distance as a range, like "1 to 3 miles away", never a closer guess, so nobody can work out where someone lives. Notification quiet hours run from 10 PM to 8 AM by default. The docs and the old deck mockup now agree on both.
