@@ -15,6 +15,24 @@ How Brad's Lovable screens get into `derps`, and what Claude Code checks before 
   repositories.
 - Brad signs off in the project chat: "The Lovable screens are approved." That message is the gate for H-1.
 
+## What the Lovable project hands over
+
+The [Lovable starter pack](https://claude.ai/artifact/8QSKvG4napGyjocRXMchVA) asks Lovable to build to
+these conventions, so the arrival checks should mostly pass:
+
+- Expo Router, strict TypeScript, React Native `StyleSheet` (no styling library).
+- One tokens file and one copy file.
+- Screens get data only through typed async functions in one data folder (the seam H-3 swaps for the API).
+- Demo controls (state toggles for empty, loading, error, offline) in one removable folder.
+- A `HANDOFF.md` listing screens, routes and data functions, which H-1 uses for the inventory.
+- Covers S-01 to S-42; S-43, adoption and the staff portal are out of scope.
+
+Open questions for Brad found while writing the pack (H-1 can't close them on its own):
+
+- The deck mockup says "About 2 miles away", but the requirements allow distance bands only. The prompts use
+  bands.
+- Quiet hours end at 8 AM in the UX spec and 7 AM in backlog MT-5. The prompts use 8 AM.
+
 ## H-1 Import and arrival check
 
 Claude Code, on branch `h-1-import-lovable-screens`:
@@ -44,7 +62,8 @@ Claude Code, on branch `h-1-import-lovable-screens`:
 | Builds | `pnpm --filter mobile typecheck` and an EAS `development` build succeed | Fix type errors without visible change |
 | Workspace | Runs as `apps/mobile` in the pnpm workspace with `packages/shared` importable | Fix config |
 | Licences | Every dependency is MIT, Apache, BSD, ISC or OFL (fonts) | Replace or flag |
-| Sample data | All sample data sits in one place that the app imports | Move it there (H-3 swaps it for the API) |
+| Sample data | All sample data sits behind the typed functions in the data folder | Move it there (H-3 swaps it for the API) |
+| Demo controls | Live in their one removable folder | Move them there; remove in H-3 |
 | Scope | Dogs and cats only; adoption hidden | Hide behind the `adoption` flag |
 
 ## H-2 Tokens, kit and copy
