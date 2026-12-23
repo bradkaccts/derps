@@ -3,6 +3,10 @@
 Newest first. Each entry is the plain-English summary from its pull request: what changed for
 members or for the project, and why.
 
+## Dec 23, 2026 — Two small choices settled
+
+Pet cards show distance as a range, like "1 to 3 miles away", never a closer guess, so nobody can work out where someone lives. Notification quiet hours run from 10 PM to 8 AM by default. The docs and the old deck mockup now agree on both.
+
 ## Dec 23, 2026 — Screens get designed in Lovable first
 
 Brad will design every app screen himself in Lovable, using sample pets and Packs, so he can get the look and feel right before anything is wired up. Meanwhile Claude Code builds the behind-the-scenes parts: the database, privacy rules, sign-in, ID checks and matching. Once Brad approves the screens, Claude Code brings them into the Derps project, checks them, and connects them to the real data without changing how they look. Launch moves from about week 16 to about week 17, because the screens now come first.

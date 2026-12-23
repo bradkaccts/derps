@@ -97,8 +97,12 @@ Claude Code updates this file in the same pull request as each task. States: `no
 
 ## Questions for Brad
 
-1. Deck distance: the mockup says "About 2 miles away", but the requirements allow distance bands only. Use bands everywhere (as the Lovable prompts do)?
-2. Quiet hours: default end is 8 AM in the UX spec and 7 AM in backlog MT-5. Use 8 AM (as the Lovable prompts do)?
+None open.
+
+## Decisions from Brad
+
+- Dec 23, 2026: the deck and pet profiles show distance bands only (for example "1 to 3 miles away"), never an estimate like "About 2 miles away".
+- Dec 23, 2026: quiet hours default to 10 PM to 8 AM.
 
 ## Weekly notes
 
