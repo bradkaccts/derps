@@ -1,6 +1,6 @@
 # Derps v1 technical spec
 
-Status: draft for Brad's review, 2026-12-22. Builds on the approved PRD, UX spec, architecture doc,
+Status: draft for Brad's review, 2026-12-22; revised 2026-12-23 (ADR 009: screens come from Lovable). Builds on the approved PRD, UX spec, architecture doc,
 quality doc and backlog. Where this file and an ADR disagree, the ADR wins and this file is fixed.
 
 This is the build-level detail Claude Code needs so that no story has to invent a schema, an API
@@ -402,7 +402,11 @@ meetup → `/messages/meetup/{id}`; Pack Walk → `/packs/{packId}/walks/{walkId
 
 ## 10. Design tokens and component kit
 
-**Tokens** live in `packages/shared/src/tokens.ts`, generated from the table in `docs/design/README.md`
+**Source.** The screens are designed in Lovable and imported at handoff (ADR 009). H-1 records
+Lovable's navigation and styling approach; if it is not Expo Router or uses a styling library, this
+section and §9 are updated to match rather than rewriting the screens.
+
+**Tokens** live in `packages/shared/src/tokens.ts` (or the styling library's theme, generated from it), pulled from the imported screens in H-2 and checked against the table in `docs/design/README.md`
 (colours, type scale, spacing 4-point grid, radii, elevation, motion durations). City themes are token
 overrides keyed by `regions.theme`. A Jest test computes WCAG contrast for every text and background pair
 used by the kit, on every theme, and fails below AA.
@@ -425,13 +429,13 @@ Rule: screens use only kit components and tokens. A lint rule blocks raw hex col
 ## 11. Copy deck
 
 All member-facing strings live in `packages/shared/src/copy/en.ts`, keyed by screen ID then element, for
-example `s22.boopUsed`, `s06.gateTitle`, `errors.slowDown`. F-5 seeds the file by extracting every string
-from the approved mockups in `docs/design/mockups/`. The lint rule `no-raw-text` blocks literal strings in
+example `s22.boopUsed`, `s06.gateTitle`, `errors.slowDown`. H-2 seeds the file by extracting every string
+from the imported Lovable screens. The lint rule `no-raw-text` blocks literal strings in
 JSX outside the dev kit route.
 
 - Changing a string's wording without changing its meaning (typo, tighter phrasing that follows the voice) is
   a normal change.
-- Changing a string's meaning, or adding a new member-facing string not in a mockup, waits for Brad.
+- Changing a string's meaning, or adding a new member-facing string not in the Lovable baseline, waits for Brad.
 - Safety strings (`s06.*`, `s42.*`, `report.*`, `errors.restricted`) use the calmer voice and are reviewed by
   the security reviewer agent as well.
 
@@ -518,7 +522,7 @@ Fixed UUIDs live in `packages/shared/src/testIds.ts` so pgTAP, Jest and Maestro 
   Cache persisted to MMKV so the last Packs, chats and deck render offline.
 - **Loading.** Skeletons shaped like the content, never a full-screen spinner after the first paint. Show
   them only after 300 ms.
-- **Empty.** Each screen's empty state is the mockup's (mascot pose plus copy key `sNN.empty*`).
+- **Empty.** Each screen's empty state is the Lovable baseline's (mascot pose plus copy key `sNN.empty*`).
 - **Error.** `ErrorState` with the mapped copy key and a retry button. Never show raw error text. Every
   unexpected error goes to Sentry.
 - **Offline.** `@react-native-community/netinfo` drives a `Banner` ("You're offline. We'll catch up when

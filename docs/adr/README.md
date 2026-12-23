@@ -14,3 +14,4 @@ Template: Status, Context, Decision, Consequences.
 - [ADR 006: Stripe Identity holds ID documents; Derps stores the result only](006-stripe-identity.md)
 - [ADR 007: Fresh baseline schema; no data migrated from Lovable Cloud](007-fresh-baseline.md)
 - [ADR 008: Open-source, self-hostable analytics and crash reporting](008-open-source-observability.md)
+- [ADR 009: Brad designs the app screens in Lovable; Claude Code builds the backend behind them](009-lovable-designs-the-screens.md)

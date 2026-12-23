@@ -13,7 +13,7 @@ description: Start a Derps build session. Picks the next ready task from the sta
    but only if its dependencies are done. Check no other open PR already works on it
    (`gh api repos/{owner}/{repo}/pulls?state=open`).
 4. Read the task's row in `docs/plan/02-implementation-plan.md`, its backlog story in
-   `docs/spec/05-backlog.md`, and every spec section it cites. For screens, also open the mockup.
+   `docs/spec/05-backlog.md`, and every spec section it cites. For screens, also open the Lovable baseline screenshots.
 5. Check the Definition of Ready. If something is missing, add a question under "Questions for Brad" in
    `status.md`, set the task to `blocked`, and go back to step 3.
 6. Create the branch `<task-id-lowercase>-<slug>` from the latest `main`, for example `pk-3-join-pack`.

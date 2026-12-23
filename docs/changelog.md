@@ -3,6 +3,10 @@
 Newest first. Each entry is the plain-English summary from its pull request: what changed for
 members or for the project, and why.
 
+## Dec 23, 2026 — Screens get designed in Lovable first
+
+Brad will design every app screen himself in Lovable, using sample pets and Packs, so he can get the look and feel right before anything is wired up. Meanwhile Claude Code builds the behind-the-scenes parts: the database, privacy rules, sign-in, ID checks and matching. Once Brad approves the screens, Claude Code brings them into the Derps project, checks them, and connects them to the real data without changing how they look. Launch moves from about week 16 to about week 17, because the screens now come first.
+
 ## Dec 22, 2026 — Build plan and technical spec ready for review
 
 Claude Code now has a detailed rulebook for the build: exactly which data the app stores and who can see it, how the app talks to the server, every screen's address, where every word on screen comes from, and which usage events we count. There is also a week-by-week plan that breaks the four-month build into about 50 small tasks, each with its tests, what it depends on and whether it needs Brad's sign-off. Claude Code gets reviewer helpers that check its own work for bugs, privacy and design differences before anything merges, plus safety rails that stop it touching the live app or secrets. Nothing gets built until Brad approves the plan.
