@@ -97,7 +97,8 @@ Claude Code updates this file in the same pull request as each task. States: `no
 
 ## Questions for Brad
 
-None yet.
+1. Deck distance: the mockup says "About 2 miles away", but the requirements allow distance bands only. Use bands everywhere (as the Lovable prompts do)?
+2. Quiet hours: default end is 8 AM in the UX spec and 7 AM in backlog MT-5. Use 8 AM (as the Lovable prompts do)?
 
 ## Weekly notes
 
