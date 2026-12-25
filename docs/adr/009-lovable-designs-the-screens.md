@@ -1,6 +1,6 @@
 # ADR 009: Brad designs the app screens in Lovable; Claude Code builds the backend behind them
 
-Status: Accepted (December 23, 2026)
+Status: Accepted (December 23, 2026). Point 5 amended by ADR 010: the backend waits for the sign-off.
 
 ## Context
 

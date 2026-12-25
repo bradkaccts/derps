@@ -1,6 +1,6 @@
 # Lovable handoff
 
-Status: draft, 2026-12-23. Decision in [ADR 009](../adr/009-lovable-designs-the-screens.md).
+Status: draft, 2026-12-23. Decisions in [ADR 009](../adr/009-lovable-designs-the-screens.md) and [ADR 010](../adr/010-lovable-first-is-the-default.md).
 
 How Brad's Lovable screens get into `derps`, and what Claude Code checks before building on them.
 
@@ -10,10 +10,12 @@ How Brad's Lovable screens get into `derps`, and what Claude Code checks before 
   sign-in, analytics or payments connected.
 - Every v1 screen in the UX spec (S-01 to S-42; S-43 is a stretch goal) exists, with its empty, loading
   and error states shown using sample data or a toggle.
-- The project is connected to GitHub, which creates its own repository (for example
-  `bradkaccts/derps-lovable`). Claude Code needs read access to it: add it to the Claude GitHub app's
+- The project is connected to GitHub, which creates its own repository. For v1 that is
+  `bradkaccts/derps-pet-social`. Claude Code needs read access to it: add it to the Claude GitHub app's
   repositories.
-- Brad signs off in the project chat: "The Lovable screens are approved." That message is the gate for H-1.
+- Brad has run his user-test rounds on the Lovable build and fixed what testers tripped on.
+- Brad signs off in the project chat: "The Lovable screens are approved." That message is the gate for H-1
+  and for every Claude Code task after it.
 
 ## What the Lovable project hands over
 
@@ -36,8 +38,8 @@ Decided by Brad on Dec 23, 2026 (the prompts already follow both):
 
 Claude Code, on branch `h-1-import-lovable-screens`:
 
-1. Record the Lovable repository's commit SHA and tag it `handoff-1` there (or note the SHA if tagging is
-   not possible).
+1. Record the commit SHA of `bradkaccts/derps-pet-social` that Brad signed off on, in the PR and in
+   `docs/design/lovable-baseline/inventory.md`. Read only: never tag, push or sync to that repository.
 2. Copy the `expo` folder into `apps/mobile` (a plain copy with the SHA in the commit message; no git
    subtree, so the two repositories never sync).
 3. Run the arrival checks below. Each failure is either fixed in H-1 (if it changes nothing Brad sees) or
@@ -90,8 +92,8 @@ Branch `h-3-data-seam`. No visible change.
 
 ## After handoff
 
-- The Lovable repository is frozen: Brad disconnects it from GitHub or stops editing it.
-- If Brad wants to redesign a screen later, he does it in Lovable and names the screens. Claude Code runs
+- The v1 import is never repeated or synced. Brad keeps the Lovable project for designing later features.
+- For a later feature or redesign, Brad designs and user-tests it in Lovable, signs off, and names the screens. Claude Code runs
   a smaller handoff (H-n) that copies only those screens, re-captures their baseline screenshots, and
   keeps the wiring. Never two-way sync.
 - Small visual tweaks can also be asked of Claude Code directly in `derps`; they still wait for Brad

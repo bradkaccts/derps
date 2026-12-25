@@ -28,9 +28,14 @@ living doc disagree, ask Brad which wins, then update the repo copy in the same 
 
 ## Hard gate
 
-**Screens come from Lovable (ADR 009, Dec 23, 2026).** Brad designs every app screen in Lovable with
-sample data. Until he posts "The Lovable screens are approved" and the handoff (H-1, see
-`docs/plan/03-lovable-handoff.md`) merges, do backend work only: no screens in `apps/mobile`. After
+**Lovable first, then plumbing (ADR 009 and ADR 010, Dec 23, 2026).** This is the default for v1 and every
+later feature members can see: Brad designs the screens in Lovable with sample data, runs user tests on
+that build, and posts "The Lovable screens are approved". Before that sign-off, write no app or backend
+code for the feature; you may draft test scripts, summarise tester notes and update the spec when Brad
+asks. After sign-off, do the handoff (H-1 for v1, a named-screen handoff later; see
+`docs/plan/03-lovable-handoff.md`), then build the backend and wire the screens. Work members can't see
+(security fixes, performance, infrastructure, the staff portal) and bug fixes in approved screens don't
+need a Lovable round. After
 handoff, the baseline in `docs/design/lovable-baseline/` plus the UX spec is the visual source of truth
 (replacing the Dec 12 mockups). Keep the screens exactly as approved; any visible difference waits for
 Brad. Never sync or push to the Lovable repository.

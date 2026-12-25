@@ -2,14 +2,15 @@
 
 Claude Code updates this file in the same pull request as each task. States: `not ready`, `ready`, `in progress`, `waiting on Brad`, `blocked`, `done`. A task is `ready` when every dependency is `done` and the Definition of Ready in [01-agentic-workflow.md](01-agentic-workflow.md) holds.
 
-**Build start:** waiting for Brad to approve the revised plan (Lovable-first screens, ADR 009). Until then every task stays `not ready`.
+**Build start:** waiting for Brad's sign-off on the Lovable screens after user tests (ADR 010). Until then every task stays `not ready`, and Claude Code writes no app or backend code.
 
-**Lovable design (phase D):** Brad is designing the screens in Lovable. H-1 starts when he posts "The Lovable screens are approved".
+**Lovable design and user tests (phases D and U):** Brad is designing the screens in Lovable, then testing them with Ventura owners. H-1 and the foundations start when he posts "The Lovable screens are approved".
 
 ## Summary
 
 | Phase | Done | Total | Exit check met |
 | --- | --- | --- | --- |
+| D and U (Brad) | — | — | no |
 | M0 | 0 | 8 | no |
 | B | 0 | 20 | no |
 | H | 0 | 5 | no |

@@ -50,6 +50,13 @@ flowchart LR
    set the task to `done` in `status.md`, and delete the branch. If it waits, label the PR `needs-brad`,
    set the task to `waiting on Brad`, and start the next task that doesn't depend on it.
 
+## New features after v1
+
+Every feature members can see follows ADR 010: Brad designs it in Lovable, runs user tests, and signs off.
+Then Claude Code updates the spec and backlog from what the tests changed, runs a named-screen handoff,
+and builds the -api and -ui tasks through this loop. A feature task isn't ready until that sign-off is in
+`status.md`.
+
 ## Definition of Ready
 
 A task can start when all of these are true:
